@@ -1,34 +1,67 @@
 {
   "app": "Gamerz Rebahan Studio",
-  "version": 2,
+  "version": 3,
   "updated_at": "2026-12-16",
-  "headline": "Mulai dari satu rekaman gameplay yang rapi.",
-  "focus": "Idle RPG Android",
-  "weekly_target": "Minimal 1 video pendek per minggu",
+  "headline": "Produksi konten gaming: rekam, kirim, edit, lalu terbitkan.",
+  "focus": "Membangun channel YouTube Gamerz Rebahan melalui konten gaming Android yang orisinal.",
+  "weekly_target": "Uji coba 3 YouTube Shorts pertama. Utamakan kualitas dan konsistensi; evaluasi setelah data tayang tersedia.",
   "today_tasks": [
     {
-      "title": "Rekam gameplay KOF: Legend",
-      "detail": "Buka game di HP. Atur perekam layar ke orientasi potret 9:16, aktifkan audio sistem saja dan matikan mikrofon. Rekam 30–45 detik gameplay tanpa notifikasi pribadi terlihat."
+      "title": "Pantau Shorts pertama",
+      "detail": "Pastikan video pertama berstatus Publik. Jangan hapus atau unggah ulang hanya karena tayangan awal sedikit. Catat tayangan, durasi tonton, dan respons setelah sekitar 24 jam."
     },
     {
-      "title": "Simpan rekaman asli",
-      "detail": "Jangan edit dulu. Pastikan video tersimpan di galeri dan suaranya terdengar. Setelah itu kembali ke percakapan ChatGPT untuk melanjutkan langkah berikutnya."
+      "title": "Siapkan rekaman gameplay berikutnya",
+      "detail": "Rekam gameplay milik sendiri dalam format portrait. Fokus pada aksi yang menarik, minimalkan menu/loading, pastikan audio game jelas, dan hindari notifikasi atau informasi pribadi. Simpan file asli lalu kirim ke ChatGPT untuk dianalisis."
+    },
+    {
+      "title": "Tunggu paket produksi",
+      "detail": "ChatGPT akan menilai rekaman, memilih bagian terbaik, mengedit video, serta menyiapkan judul, deskripsi, dan hashtag. Tonton hasil edit dan setujui sebelum mengunggah."
+    }
+  ],
+  "workflow": [
+    {
+      "step": 1,
+      "owner": "ChatGPT",
+      "task": "Riset ide, tren, dan konsep konten. Klaim tren atau berita harus diverifikasi."
+    },
+    {
+      "step": 2,
+      "owner": "Pengguna",
+      "task": "Merekam gameplay sendiri dan mengirim file asli."
+    },
+    {
+      "step": 3,
+      "owner": "ChatGPT",
+      "task": "Menganalisis rekaman, memilih momen, mengedit, dan menyiapkan materi publikasi."
+    },
+    {
+      "step": 4,
+      "owner": "Pengguna",
+      "task": "Memeriksa hasil akhir, mengunggah ke YouTube, mengatur publikasi, dan memastikan deskripsi terpasang."
+    },
+    {
+      "step": 5,
+      "owner": "Bersama",
+      "task": "Mengevaluasi data YouTube Studio dan menentukan eksperimen konten berikutnya."
     }
   ],
   "research": [
     {
       "title": "Standar riset",
-      "detail": "Informasi tren, update, tanggal rilis, dan angka pemain harus diperiksa dari sumber terbaru. Setiap kabar diberi label resmi, rumor, atau belum terverifikasi."
+      "detail": "Periksa sumber dan tanggal untuk tren, update, tanggal rilis, dan angka pemain. Bedakan informasi resmi, rumor, dan yang belum terverifikasi."
     },
     {
-      "title": "Fokus awal",
-      "detail": "Prioritaskan game Idle RPG Android. MMORPG dan game lain masuk jika ada perkembangan besar yang layak diberitakan."
+      "title": "Standar orisinalitas",
+      "detail": "Utamakan rekaman gameplay sendiri. Hindari mengambil video orang lain atau memakai musik tanpa hak. Gameplay mentah yang berulang dapat lemah untuk monetisasi; tambahkan konteks, teks, komentar, atau editing yang memberi nilai."
     }
   ],
   "content_plan": {
-    "format": "YouTube Shorts, dapat disesuaikan ke TikTok dan Instagram Reels",
-    "angle": "Pengalaman bermain langsung, bukan klaim bahwa game sedang tren tanpa bukti",
-    "voice": "Mulai dengan teks di layar; latihan voice-over dilakukan bertahap"
+    "format": "YouTube Shorts sebagai format utama; adaptasi ke platform lain hanya jika sesuai.",
+    "angle": "Gameplay Android, momen pertarungan, tips, dan pengalaman bermain yang benar-benar dialami.",
+    "editing": "Potong loading/menu yang tidak perlu, pertahankan audio game yang layak, gunakan teks dan efek seperlunya. Jangan mengorbankan kejelasan gameplay demi efek.",
+    "publishing": "ChatGPT menyiapkan file video dan metadata. Pengguna tetap memeriksa serta mengunggah sendiri; tidak ada publikasi otomatis.",
+    "evaluation": "Nilai tayangan, retensi/durasi tonton, dan respons setelah data tersedia. Jangan menyimpulkan performa dari satu video atau beberapa jam pertama."
   },
-  "next_step": "Setelah rekaman tersimpan, laporkan bahwa rekaman sudah selesai. Jangan lanjut editing sebelum kualitas rekaman diperiksa."
+  "next_step": "Shorts pertama sudah diunggah. Pastikan statusnya Publik dan deskripsi tersimpan. Rekam gameplay berikutnya lalu kirim file asli untuk analisis dan editing."
 }
