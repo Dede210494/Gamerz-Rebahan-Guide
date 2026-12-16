@@ -1,0 +1,34 @@
+{
+  "app": "Gamerz Rebahan Studio",
+  "version": 2,
+  "updated_at": "2026-12-16",
+  "headline": "Mulai dari satu rekaman gameplay yang rapi.",
+  "focus": "Idle RPG Android",
+  "weekly_target": "Minimal 1 video pendek per minggu",
+  "today_tasks": [
+    {
+      "title": "Rekam gameplay KOF: Legend",
+      "detail": "Buka game di HP. Atur perekam layar ke orientasi potret 9:16, aktifkan audio sistem saja dan matikan mikrofon. Rekam 30–45 detik gameplay tanpa notifikasi pribadi terlihat."
+    },
+    {
+      "title": "Simpan rekaman asli",
+      "detail": "Jangan edit dulu. Pastikan video tersimpan di galeri dan suaranya terdengar. Setelah itu kembali ke percakapan ChatGPT untuk melanjutkan langkah berikutnya."
+    }
+  ],
+  "research": [
+    {
+      "title": "Standar riset",
+      "detail": "Informasi tren, update, tanggal rilis, dan angka pemain harus diperiksa dari sumber terbaru. Setiap kabar diberi label resmi, rumor, atau belum terverifikasi."
+    },
+    {
+      "title": "Fokus awal",
+      "detail": "Prioritaskan game Idle RPG Android. MMORPG dan game lain masuk jika ada perkembangan besar yang layak diberitakan."
+    }
+  ],
+  "content_plan": {
+    "format": "YouTube Shorts, dapat disesuaikan ke TikTok dan Instagram Reels",
+    "angle": "Pengalaman bermain langsung, bukan klaim bahwa game sedang tren tanpa bukti",
+    "voice": "Mulai dengan teks di layar; latihan voice-over dilakukan bertahap"
+  },
+  "next_step": "Setelah rekaman tersimpan, laporkan bahwa rekaman sudah selesai. Jangan lanjut editing sebelum kualitas rekaman diperiksa."
+}
