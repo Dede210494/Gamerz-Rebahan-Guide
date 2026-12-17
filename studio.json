@@ -1,53 +1,56 @@
 {
   "app": "Gamerz Rebahan Studio",
-  "version": 5,
-  "updated_at": "2026-12-16",
-  "headline": "Studio otomatis: ChatGPT mengelola riset dan produksi, kamu cukup melihat arahan.",
-  "focus": "Channel Gamerz Rebahan hanya berfokus pada game Android MMORPG dan Idle RPG.",
-  "weekly_target": "Menjalankan produksi Shorts secara konsisten berdasarkan hasil riset dan evaluasi. Tidak ada target atau catatan manual yang harus diisi pengguna di aplikasi.",
+  "version": 6,
+  "updated_at": "2026-12-17",
+  "headline": "Pusat produksi jaringan 20 channel: riset dan keputusan disiapkan ChatGPT, kamu fokus pada persetujuan dan rekaman yang diperlukan.",
+  "focus": "Membangun peluang dari portofolio hingga 20 channel secara bertahap. Jangan mengaktifkan 20 channel sekaligus. Gamerz Rebahan Studio tetap menjadi kandidat channel gaming dengan fokus MMORPG Android dan Idle RPG Android.",
+  "weekly_target": "Tahap pertama adalah riset 20 niche, menilai kelayakan, lalu memilih maksimal 3 channel pilot. Perluas hanya setelah format, kualitas, dan proses produksi terbukti berjalan.",
   "today_tasks": [
     {
-      "title": "Riset dan pilih game",
-      "detail": "ChatGPT bertanggung jawab meneliti game MMORPG dan Idle RPG Android, memeriksa tren Indonesia, aktivitas game, update, persaingan konten, dan peluang Shorts. ChatGPT menentukan game serta ide berikutnya dan menyampaikan hasilnya di percakapan."
+      "title": "Riset 20 peluang channel",
+      "detail": "ChatGPT meneliti niche, permintaan penonton, persaingan, potensi format Shorts dan video panjang, kebutuhan produksi, risiko hak cipta, serta kecocokan untuk produksi berbantuan AI. Hasil riset dan sumbernya disampaikan di percakapan."
     },
     {
-      "title": "Rekam sesuai instruksi",
-      "detail": "Pengguna hanya merekam gameplay milik sendiri setelah menerima instruksi spesifik dari ChatGPT di percakapan. Tidak perlu mencari game, menulis ide, atau mengisi catatan di aplikasi."
+      "title": "Pilih maksimal 3 channel pilot",
+      "detail": "Jangan membuat 20 channel aktif sekaligus. Pilih tiga kandidat terbaik berdasarkan data dan kemampuan produksi. Gamerz Rebahan Studio tetap menjadi kandidat gaming; fokus saat ini MMORPG Android dan Idle RPG Android sampai ada alasan berbasis data untuk mengubahnya."
     },
     {
-      "title": "Produksi dan publikasi",
-      "detail": "ChatGPT menganalisis rekaman, memilih momen, mengedit video, dan menyiapkan judul, deskripsi, hashtag, serta thumbnail bila diperlukan. Pengguna cukup memeriksa hasil dan mengunggahnya."
+      "title": "Produksi dengan persetujuan manusia",
+      "detail": "ChatGPT menyiapkan ide, naskah, storyboard, arahan rekaman, edit, judul, deskripsi, dan thumbnail. Kamu memeriksa hasil akhir, merekam gameplay milik sendiri bila diperlukan, lalu mengunggah. Jangan mengunggah konten AI massal yang repetitif atau tidak memberi nilai tambah."
     },
     {
-      "title": "Evaluasi",
-      "detail": "Pengguna dapat mengirim screenshot/data YouTube Studio di percakapan. ChatGPT menganalisis hasil dan menentukan langkah berikutnya. Tidak perlu menyalin data ke aplikasi."
+      "title": "Evaluasi sebelum diperluas",
+      "detail": "Nilai retensi, swipe-away, durasi tonton, komentar, subscriber, beban produksi, dan kepatuhan hak cipta/kebijakan monetisasi. Tambah channel hanya jika proses pilot terbukti layak."
     }
   ],
   "research": [
     {
-      "title": "Fokus genre",
-      "detail": "MMORPG Android dan Idle RPG Android saja. Jangan mengarahkan channel ke MOBA, battle royale, sepak bola, atau genre lain."
+      "title": "Strategi diversifikasi",
+      "detail": "Tujuan 20 channel adalah memperbanyak peluang, bukan menjamin pendapatan 20 kali lipat. Risiko tidak sepenuhnya terpisah jika semua channel memakai format, sumber, atau pola konten yang sama."
     },
     {
-      "title": "Semua koordinasi di ChatGPT",
-      "detail": "Percakapan, laporan rekaman, persetujuan hasil edit, dan evaluasi dilakukan di chat ChatGPT. Aplikasi adalah dashboard baca-saja untuk melihat instruksi terbaru; tidak ada input catatan manual."
+      "title": "Urutan pelaksanaan",
+      "detail": "Riset 20 niche → shortlist 5 → uji maksimal 3 pilot → evaluasi → baru pertimbangkan ekspansi. Jumlah channel aktif ditentukan oleh kualitas dan kapasitas produksi, bukan target angka semata."
+    },
+    {
+      "title": "Orisinalitas dan kebijakan",
+      "detail": "Setiap video harus punya kontribusi orisinal seperti demonstrasi sendiri, komentar, analisis, penyuntingan bermakna, atau informasi yang diverifikasi. Hindari klip berhak cipta tanpa izin dan produksi massal repetitif."
     },
     {
       "title": "Batas otomatisasi",
-      "detail": "Panduan yang tampil di aplikasi diperbarui dari server saat tombol Perbarui Hasil Otomatis ditekan atau saat aplikasi memeriksa pembaruan. Riset tidak berjalan di latar belakang secara mandiri; ChatGPT melakukan riset dalam percakapan dan memperbarui panduan ketika hasilnya siap."
-    },
-    {
-      "title": "Keamanan dan orisinalitas",
-      "detail": "Gunakan rekaman gameplay sendiri dan musik yang memiliki hak penggunaan. Tambahkan konteks, analisis, teks, komentar, atau editing yang memberi nilai tambah."
+      "detail": "ChatGPT dapat meneliti, menyusun materi, menganalisis file/data yang diberikan, dan memperbarui panduan saat bekerja di percakapan. Aplikasi ini tidak menjalankan riset di latar belakang dan tidak mengunggah video secara otomatis."
     }
   ],
   "content_plan": {
-    "format": "YouTube Shorts sebagai format utama.",
-    "genres": ["MMORPG Android", "Idle RPG Android"],
-    "angle": "Boss hunting, leveling, build karakter, auto battle, AFK progress, summon, formasi, update game, dan tips yang diuji.",
-    "editing": "ChatGPT memilih momen terbaik dan mengedit seperlunya tanpa mengorbankan kejelasan gameplay.",
+    "format": "Shorts untuk pengujian cepat; video panjang dipakai bila topik membutuhkan penjelasan dan layak berdasarkan data.",
+    "genres": [
+      "MMORPG Android",
+      "Idle RPG Android"
+    ],
+    "angle": "Untuk kandidat gaming: boss hunting, leveling, build karakter, auto battle, AFK progress, summon, formasi, update game, dan tips yang diuji sendiri.",
+    "editing": "Gunakan footage milik sendiri atau aset berlisensi. Editing harus memperjelas nilai video, bukan sekadar mengulang template.",
     "publishing": "ChatGPT menyiapkan file dan metadata. Pengguna memeriksa serta mengunggah sendiri.",
-    "evaluation": "ChatGPT menganalisis data YouTube Studio yang dikirim melalui percakapan."
+    "evaluation": "ChatGPT menganalisis data YouTube Studio yang dibagikan melalui percakapan."
   },
-  "next_step": "Tunggu hasil riset dan instruksi game berikutnya di percakapan ChatGPT. Tidak ada catatan yang perlu diisi di aplikasi."
+  "next_step": "Mulai riset 20 niche dan susun peringkat berdasarkan peluang, tingkat persaingan, biaya/waktu produksi, orisinalitas, dan risiko monetisasi. Jangan membuat channel baru sebelum hasil riset dan tiga pilot disepakati."
 }
